@@ -1,0 +1,5 @@
+========== BAO CAO THONG KE ==========
+Tong so sinh vien: 6
+Diem trung binh cao nhat: 9.50
+Sinh vien dat ket qua cao nhat:
+SV06 - Le Manh Phong - Diem trung binh: 9.50
